@@ -18,6 +18,7 @@ community:
 ===================================  ======================================================
 Plugin                               Status (*Experimental*, *Production*, or *Deprecated*)
 ===================================  ======================================================
+tutor-contrib-competencies           Experimental
 tutor-contrib-frontend-base          Deprecated
 tutor-contrib-google-analytics       Experimental
 tutor-contrib-learner-dashboard-mfe  Deprecated
